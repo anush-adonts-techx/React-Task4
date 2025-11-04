@@ -1,0 +1,19 @@
+.write-article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: auto;
+  max-width: 600px;
+}
+
+.write-article input,
+.write-article textarea {
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  width: 100%;
+}
+
+.write-article textarea {
+  resize: vertical;
+}
