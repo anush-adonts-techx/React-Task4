@@ -1,0 +1,15 @@
+.error-page {
+  padding: 50px;
+  text-align: center;
+}
+
+.error-page h1 {
+  color: #e63946;
+  font-size: 4rem;
+  margin-bottom: 10px;
+}
+
+.error-link {
+  color: #007bff;
+  text-decoration: underline;
+}
